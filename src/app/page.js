@@ -110,7 +110,7 @@ export default function Reels() {
   const descriptionVariants = {
     initial: { opacity: 0, y: -20 },
     animate: { opacity: 1, y: 0 }
-  }
+  };
 
   return (
     <div
